@@ -470,5 +470,11 @@ A prioridade inicial é simplificar o cadastro, melhorar as orientações do pri
 O acompanhamento contínuo das métricas permitirá identificar dificuldades, priorizar correções e evoluir a plataforma de acordo com as necessidades dos pequenos comerciantes.
 
 ---
+## Documentação
+
+- [Manual de Operação da equipe](docs/manual-de-operacao.md)
+- [Backlog priorizado](docs/backlog.md)
+- [Decisões (ADRs)](docs/adr/)
+- [Painel de métricas](metricas/painel.md)
 
 *Clean-Financy — Gestão financeira simples para quem faz o comércio acontecer.*
